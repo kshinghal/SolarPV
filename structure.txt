@@ -1,0 +1,6 @@
+pv-ai-thermal-optimization/
+├── README.md
+├── requirements.txt
+├── pv_thermal_model.py      # Coupled thermal–electrical model + 4,320-sample dataset generator
+├── train_ann.py             # 5-16-8-1 MLP temperature predictor (Table 1A & 1B)
+└── train_dqn.py             # 64-32 DQN cooling controller & baseline comparison (Sections 5 & 7)
